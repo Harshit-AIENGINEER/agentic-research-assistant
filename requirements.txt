@@ -11,3 +11,4 @@ e2b-code-interpreter
 langgraph
 langchain-core
 langchain-openai
+langchain-ollama
